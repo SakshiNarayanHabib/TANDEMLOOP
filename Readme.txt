@@ -15,8 +15,6 @@ This repository contains solutions to the **TANDEMLOOP Full Stack Developer Scre
    - Example: `python Problem-1.py`
    
 ## Submission:
-- **Repository Name**: Full Stack Developer Screening Test - {Your Full Name}
-- **GitHub Repository Link**: {Your GitHub Repository Link}
 - **Language**: Python
 
 ## Contact:
